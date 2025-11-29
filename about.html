@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products - Kath's Art Gallery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body style="background-image: url('./images for web/bg.jpg');"></bodystyle></body>
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">My Art Gallery</h1>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">Products</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <body background="bgf.jpg"></body>
+      </ul>
+    </nav>
+  </header>
+ <main> 
+<section class="cards-section">
+<h2>Featured Artworks</h2>
+
+<button class="container-button" id="myButton">
+  <span class="button-icon">⭐</span>
+  <span class="button-text"><bold>Like my art?</bold></span>
+</button>
+
+<p id="message" style="display: none; margin-top: 15px; padding: 10px; border: 1px solid #9bd2ff; border-radius: 4px;">
+  Check out this link >w> <a href="https://www.instagram.com/_dark_is_lost_14/?hl=en">My art acc</a>
+</p>
+
+
+<script>
+  const button = document.getElementById('myButton');
+  const message = document.getElementById('message');
+
+  function handleClick() {
+    if (message.style.display === 'none') {
+      message.style.display = 'block';
+      button.querySelector('.button-text').textContent = 'Hide Message';
+    } else {
+      message.style.display = 'none';
+      button.querySelector('.button-text').textContent = 'Click to Reveal';
+    }
+  }
+
+  button.addEventListener('click', handleClick);
+</script>
+<div class="card-container">
+<div class="card">
+<img src="./images for web/sage.png" alt="Art 1" />
+<h3>Artwork One</h3>
+<p>Art thumbnails.</p>
+</div>
+
+
+<div class="card">
+<img src="./images for web/me.png" alt="Art 2" />
+<h3>Artwork Two</h3>
+<p>More about me and my arts.</p>
+</div>
+
+
+<div class="card">
+<img src="./images for web/lol.png" alt="Art 3" />
+<h3>Artwork Three</h3>
+<p>Simple silly doodles.</p>
+</div>
+</div>
+</section>
+ </main>
+
+<footer>
+<p>&copy; 2025 Kath's Art Gallery</p>
+</footer>
+</script>
+<style>
+  
+ .hero { 
+  
+  background-color: #1a3550;  
+  color: white; 
+  display: flex;              
+  flex-direction: column;     
+  justify-content: center;   
+  align-items: center;       
+  text-align: center; 
+  padding: 100px 20px; 
+  height: 50vh;            
+}
+  .hero h1 {
+    font-size: 2em;
+    margin-bottom: 10px;
+  }
+
+  .hero p {
+    font-size: 1.2em;
+  }
+</style>
+
+</body>
+</html>

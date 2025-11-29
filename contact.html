@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact - Kath's Art Gallery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body style="background-image: url('./images for web/bg.jpg');">
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">My Art Gallery</h1>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">Products</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="contact-section">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name">
+    <div id="nameError" class="error"></div>
+
+    <label for="email">Email:  </label>
+    <input type="text" id="email" name="email">
+    <div id="emailError" class="error"></div>
+
+    <label for="message">Message:</label>
+    <textarea id="message" name="message" rows="5"></textarea>
+    <div id="messageError" class="error"></div>
+
+    <button class="highlight-btn">Send</button>
+  </form>
+
+  <script src="script.js"></script>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Kath's Art Gallery</p>
+  </footer>
+</body>
+</html>
